@@ -343,3 +343,11 @@
         gap: 32px;
     }
 }
+
+.button:focus-visible,
+.social-link:focus-visible,
+.footer-email:focus-visible,
+.header-logo:focus-visible {
+    outline: 3px solid #FA7453;
+    outline-offset: 4px;
+}
